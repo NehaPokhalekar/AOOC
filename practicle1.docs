@@ -1,0 +1,28 @@
+Basic Structure Of Java Program :
+A Java program consists of different sections that define its organization and execution. The main components are:
+1.	Documentation section – Describes the program using comments.
+2.	Package declaration – Specifies the package name.
+3.	Import section – Imports predefined classes and packages.
+4.	Class declaration – Defines the class.
+5.	Main method – Starting point of a traditional standalone Java application.
+6.	Variable declaration – Declares variables to store data.
+7.	Statements – Contains executable instructions.
+These components help organize and execute Java programs properly.
+
+JVM and it’s Role
+Definition: JVM stands for Java Virtual Machine. It is a part of JRE that executes Java bytecode and provides a runtime environment for Java programs.
+Main Roles of JVM
+1.	Code Execution: Executes Java bytecode (.class files).
+2.	Platform Independence: Allows Java bytecode to run on different operating systems with a compatible JVM.
+3.	Memory Management: Allocates and manages memory during program execution.
+4.	Garbage Collection: Automatically removes unused objects from memory.
+5.	Security: Verifies bytecode and provides a secure execution environment.
+6.	Exception Handling: Helps manage runtime errors and exceptions.
+
+Working of JVM :
+1.	Write Java source code (.java).
+2.	Compiler converts it into bytecode (.class).
+3.	JVM loads and executes the bytecode.
+4.	Program produces the output.
+
+
