@@ -9,6 +9,25 @@ A Java program consists of different sections that define its organization and e
 7.	Statements – Contains executable instructions.
 These components help organize and execute Java programs properly.
 
+// 1. Documentation Section
+
+package mypackage;  // 2. Package Statement
+
+import java.util.*; // 3. Import Statement
+
+class Demo           // 4. Class Declaration
+{
+    // 5. Variable Declaration
+
+    public static void main(String[] args)  // 6. Main Method
+    {
+        // 7. Program Statements
+
+        System.out.println("Hello Java");
+    }
+}
+
+
 JVM and it’s Role
 Definition: JVM stands for Java Virtual Machine. It is a part of JRE that executes Java bytecode and provides a runtime environment for Java programs.
 Main Roles of JVM
@@ -26,3 +45,41 @@ Working of JVM :
 4.	Program produces the output.
 
 
+
+Default Imported Package: java.lang
+
+The java.lang package is automatically imported into every Java program by the compiler.
+• Purpose. It contains the core classes fundamental to the Java language.
+• Usage. You do not need to write an import java.lang.*; statement at the top of your file to use its classes.
+• Common classes included. String, System, Object, Math, Thread, and wrapper classes like Integer and Double.
+
+
+Example:
+class Demo
+{
+    public static void main(String[] args)
+    {
+        System.out.println("Hello Java");
+    }
+}
+
+Explanation :
+1. public
+- public is an access modifier.
+- It allows the JVM (Java Virtual Machine) to access the main method from outside the class.
+
+2. static
+- static means the method belongs to the class, not to an object.
+- JVM can call the main method without creating an object of the class.
+
+3. void
+- void means the method does not return any value.
+
+4. main
+- main is the name of the method.
+- It is the starting point of Java program execution.
+
+5. String[] args
+- It is used to accept command-line arguments.
+- String[] means an array of strings.
+- args is the variable name.
